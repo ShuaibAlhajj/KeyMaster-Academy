@@ -70,7 +70,7 @@ Data is stored in this browser under the versioned `keymaster-academy-v1` localS
 
 ## GitHub Pages
 
-The included `.github/workflows/pages.yml` publishes the repository root on each push to `main` and on manual workflow dispatch. It uses GitHub's official Pages configure, artifact upload, and deploy actions; there is no project build step. The workflow needs `pages: write` and `id-token: write`. If the first run cannot configure Pages automatically, open **Settings → Pages**, choose **GitHub Actions** as the build and deployment source, save, and rerun the workflow.
+The included `.github/workflows/pages.yml` publishes the repository root on each push to `main` and on manual workflow dispatch. It uses GitHub's official Pages configure, artifact upload, and deploy actions; there is no project build step. The workflow needs `pages: write` and `id-token: write`, and requests first-time Pages enablement. If repository policy blocks workflow-based enablement, open **Settings → Pages**, choose **GitHub Actions** as the build and deployment source, save, and rerun the workflow.
 
 ## Accessibility and known limitations
 
