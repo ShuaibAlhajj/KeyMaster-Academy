@@ -70,7 +70,7 @@ Data is stored in this browser under the versioned `keymaster-academy-v1` localS
 
 ## GitHub Pages
 
-This project is deployable as a static site from the repository root on the `main` branch. In the repository, open **Settings → Pages**, select **Deploy from a branch**, choose `main` and `/ (root)`, then save. GitHub Pages publishes the root `index.html`; no build action is required. Allow a few minutes for the first publication.
+The included `.github/workflows/pages.yml` publishes the repository root on each push to `main` and on manual workflow dispatch. It uses GitHub's official Pages configure, artifact upload, and deploy actions; there is no project build step. The workflow needs `pages: write` and `id-token: write`. If the first run cannot configure Pages automatically, open **Settings → Pages**, choose **GitHub Actions** as the build and deployment source, save, and rerun the workflow.
 
 ## Accessibility and known limitations
 
