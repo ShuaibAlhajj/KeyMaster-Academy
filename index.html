@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7fb">
+  <meta name="description" content="Build accurate, confident touch-typing skills in English and Arabic with KeyMaster Academy.">
+  <title>KeyMaster Academy — Type with intention</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#home" aria-label="KeyMaster Academy home">
+        <span class="brand-mark" aria-hidden="true">K</span>
+        <span>keymaster<span class="brand-sub">ACADEMY</span></span>
+      </a>
+      <div class="side-label" data-i18n="workspace">WORKSPACE</div>
+      <nav class="main-nav" aria-label="Main navigation">
+        <button class="nav-link active" data-view="home"><span class="nav-icon">⌂</span><span data-i18n="nav.home">Overview</span></button>
+        <button class="nav-link" data-view="learn"><span class="nav-icon">◎</span><span data-i18n="nav.learn">Learning paths</span></button>
+        <button class="nav-link" data-view="keyboard"><span class="nav-icon">⌨</span><span data-i18n="nav.keyboard">Keyboard explorer</span></button>
+        <button class="nav-link" data-view="guide"><span class="nav-icon">☝</span><span data-i18n="nav.guide">Finger position guide</span></button>
+        <button class="nav-link" data-view="practice"><span class="nav-icon">↗</span><span data-i18n="nav.practice">Practice studio</span></button>
+        <button class="nav-link" data-view="shortcuts"><span class="nav-icon">⌘</span><span data-i18n="nav.shortcuts">Shortcuts academy</span></button>
+        <button class="nav-link" data-view="progress"><span class="nav-icon">▥</span><span data-i18n="nav.progress">My progress</span></button>
+        <button class="nav-link" data-view="about"><span class="nav-icon">ⓘ</span><span data-i18n="nav.about">About & research</span></button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="daily-card">
+          <div class="daily-top"><span class="daily-icon">✦</span><span data-i18n="dailyGoal">DAILY GOAL</span></div>
+          <strong><span id="goal-minutes">0</span> / 10 min</strong>
+          <div class="progress-track"><span id="goal-progress"></span></div>
+          <small data-i18n="littleEachDay">A little practice goes a long way.</small>
+        </div>
+        <button class="nav-link" data-view="settings"><span class="nav-icon">⚙</span><span data-i18n="nav.settings">Settings</span></button>
+        <div class="profile-row"><div class="avatar">K</div><div><strong data-i18n="yourProfile">Your profile</strong><small data-i18n="savedOnDevice">Saved on this device</small></div><span class="local-dot" title="Local progress"></span></div>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <button class="icon-button mobile-menu" id="menu-toggle" aria-label="Open navigation">☰</button>
+        <div class="breadcrumb"><span data-i18n="academy">Academy</span><span class="crumb-sep">/</span><strong id="current-breadcrumb">Overview</strong></div>
+        <div class="top-actions">
+          <label class="sr-only" for="ui-language">Interface language</label>
+          <select id="ui-language" class="select-compact" aria-label="Interface language">
+            <option value="en">English UI</option><option value="ar">واجهة عربية</option>
+          </select>
+          <button class="icon-button theme-toggle" id="theme-toggle" aria-label="Toggle dark theme">◐</button>
+          <button class="avatar top-avatar" data-view="settings" aria-label="Open settings">K</button>
+        </div>
+      </header>
+
+      <div class="page-wrap">
+        <section class="view active" id="view-home">
+          <div class="welcome-row">
+            <div><div class="eyebrow"><span class="live-dot"></span><span data-i18n="yourLearningSpace">YOUR LEARNING SPACE</span></div>
+              <h1 data-i18n="welcomeTitle">Make every keystroke<br><span class="text-gradient">a little more intentional.</span></h1>
+              <p class="lead" data-i18n="welcomeLead">A calm, guided way to build accuracy and fluency in English and Arabic.</p>
+            </div>
+            <div class="welcome-art" aria-hidden="true"><div class="art-orbit orbit-a"></div><div class="art-orbit orbit-b"></div><div class="art-key">K</div><span class="art-spark spark-a">✦</span><span class="art-spark spark-b">·</span></div>
+          </div>
+
+          <div class="quick-stats">
+            <article class="stat-card"><div class="stat-head"><span data-i18n="practiceTime">PRACTICE TIME</span><span class="stat-icon blue">◷</span></div><strong id="stat-time">0 <small>min</small></strong><div class="stat-note" data-i18n="allTimePractice">Total focused practice</div></article>
+            <article class="stat-card"><div class="stat-head"><span data-i18n="bestSpeed">BEST SPEED</span><span class="stat-icon purple">↗</span></div><strong id="stat-speed">— <small>WPM</small></strong><div class="stat-note" data-i18n="bestSession">Your best finished session</div></article>
+            <article class="stat-card"><div class="stat-head"><span data-i18n="accuracy">ACCURACY</span><span class="stat-icon green">◎</span></div><strong id="stat-accuracy">—<small>%</small></strong><div class="stat-note" data-i18n="recentAccuracy">Across completed sessions</div></article>
+            <article class="stat-card"><div class="stat-head"><span data-i18n="dayStreak">DAY STREAK</span><span class="stat-icon orange">♨</span></div><strong id="stat-streak">0 <small>days</small></strong><div class="stat-note" data-i18n="keepMomentum">Keep your momentum going</div></article>
+          </div>
+
+          <div class="section-heading"><div><div class="eyebrow" data-i18n="recommended">RECOMMENDED</div><h2 data-i18n="continueJourney">Continue your journey</h2></div><span class="panel-badge" id="current-level">LEVEL 0 · ENGLISH</span><button class="text-button" data-view="learn"><span data-i18n="allPaths">All learning paths</span> <span aria-hidden="true">→</span></button></div>
+          <div class="path-grid">
+            <article class="path-card english-path"><div class="path-card-top"><span class="language-pill"><span class="pill-dot"></span> ENGLISH · QWERTY</span><span class="path-arrow">↗</span></div><div class="path-illustration english-keys" aria-hidden="true"><span>A</span><span>S</span><span>D</span><span>F</span></div><h3 data-i18n="englishFoundations">English foundations</h3><p data-i18n="englishDesc">Build accuracy from home row to confident everyday typing.</p><div class="path-footer"><span id="english-progress-label">0% complete</span><span class="mini-track"><i id="english-progress"></i></span><button class="small-primary" data-start-track="en" data-i18n="startLearning">Start learning</button></div></article>
+            <article class="path-card arabic-path"><div class="path-card-top"><span class="language-pill"><span class="pill-dot"></span> العربية · ARABIC 101</span><span class="path-arrow">↗</span></div><div class="path-illustration arabic-keys" aria-hidden="true" lang="ar" dir="rtl"><span>ش</span><span>س</span><span>ي</span><span>ب</span></div><h3 data-i18n="arabicFoundations">Arabic foundations</h3><p data-i18n="arabicDesc">Learn the Arabic 101 layout by physical position and finger reach.</p><div class="path-footer"><span id="arabic-progress-label">0% complete</span><span class="mini-track"><i id="arabic-progress"></i></span><button class="small-primary violet" data-start-track="ar" data-i18n="startLearning">Start learning</button></div></article>
+          </div>
+
+          <div class="section-heading lower-heading"><div><div class="eyebrow" data-i18n="yourFocus">YOUR FOCUS</div><h2 data-i18n="practiceInsights">Practice insights</h2></div><button class="text-button" data-view="progress"><span data-i18n="viewAnalytics">View analytics</span> <span aria-hidden="true">→</span></button></div>
+          <div class="insights-grid"><article class="panel activity-panel"><div class="panel-head"><div><h3 data-i18n="weeklyActivity">Weekly activity</h3><p data-i18n="practiceMinutes">Practice minutes · last 7 days</p></div><span class="panel-badge" data-i18n="thisWeek">THIS WEEK</span></div><div class="week-chart" id="week-chart" aria-label="Practice minutes for the last seven days"></div></article>
+            <article class="panel focus-panel"><div class="panel-head"><div><h3 data-i18n="keysToRevisit">Keys to revisit</h3><p data-i18n="basedOnPractice">Based on your practice sessions</p></div><span class="focus-icon">⌖</span></div><div id="weak-keys" class="weak-keys"><div class="empty-note" data-i18n="practiceToFind">Complete a practice to discover your focus keys.</div></div><div class="strong-title">Reliable keys</div><div id="strong-keys" class="weak-keys"><span class="empty-note">Keys appear after five accurate attempts.</span></div><button class="outline-button" data-view="practice" data-i18n="practiceWeakKeys">Practice focus keys</button></article></div>
+        </section>
+
+        <section class="view" id="view-learn">
+          <div class="page-intro"><div class="eyebrow" data-i18n="structuredPaths">STRUCTURED LEARNING PATHS</div><h1 data-i18n="learnAtYourPace">Learn at your own pace.</h1><p class="lead" data-i18n="pathsLead">Small, deliberate lessons. Progress unlocks when accuracy is ready—not when a timer runs out.</p></div>
+          <div class="track-switch" role="tablist" aria-label="Learning language"><button class="track-tab active" data-track="en" role="tab" aria-selected="true">English <small>QWERTY</small></button><button class="track-tab" data-track="ar" role="tab" aria-selected="false">العربية <small>Arabic 101</small></button></div>
+          <div id="lesson-list" class="lesson-list"></div>
+        </section>
+
+        <section class="view" id="view-keyboard">
+          <div class="page-intro"><div class="eyebrow" data-i18n="layoutExplorer">LAYOUT EXPLORER</div><h1 data-i18n="meetYourKeyboard">Meet your keyboard.</h1><p class="lead" data-i18n="keyboardLead">Explore physical key positions, layout output, modifiers, and recommended fingers.</p></div>
+          <div class="panel keyboard-panel"><div class="keyboard-toolbar"><div class="segmented" role="group" aria-label="Keyboard layout"><button class="layout-choice active" data-layout="en">English QWERTY</button><button class="layout-choice" data-layout="ar">Arabic 101</button></div><div class="legend"><span><i class="finger-dot f-lp"></i>Little</span><span><i class="finger-dot f-lr"></i>Ring</span><span><i class="finger-dot f-lm"></i>Middle</span><span><i class="finger-dot f-li"></i>Index</span><span><i class="finger-dot f-thumb"></i>Thumb</span></div></div><div id="keyboard" class="keyboard" aria-label="Interactive keyboard layout"></div><div class="key-detail" id="key-detail"><span class="detail-symbol">⌨</span><span data-i18n="selectKey">Select a key to inspect its output and finger guidance.</span></div></div>
+          <div class="tip-row"><span class="tip-icon">✦</span><p data-i18n="keyboardTip"><strong>Technique tip</strong> Keep wrists relaxed. Reach with the assigned finger, then return it to its home position. Your browser cannot detect which finger you physically use.</p></div>
+        </section>
+
+        <section class="view" id="view-guide">
+          <div class="page-intro"><div class="eyebrow">FINGER POSITION GUIDE</div><h1>Small reaches. Relaxed hands.</h1><p class="lead">Touch typing is a movement habit. Use the same finger zone consistently, return to home position, and let comfort—not force—guide your posture.</p></div>
+          <div class="panel keyboard-panel"><div class="panel-head"><div><h3>Ten-finger zones</h3><p>Color indicates the recommended finger zone for each mapped physical key.</p></div></div><div class="finger-zone-grid"><span class="finger-zone f-lp">Left little</span><span class="finger-zone f-lr">Left ring</span><span class="finger-zone f-lm">Left middle</span><span class="finger-zone f-li">Left index</span><span class="finger-zone f-li">Left index</span><span class="finger-zone f-ri">Right index</span><span class="finger-zone f-ri">Right index</span><span class="finger-zone f-rm">Right middle</span><span class="finger-zone f-rr">Right ring</span><span class="finger-zone f-rp">Right little</span></div><div class="finger-guide-cards"><article><span class="guide-step">01</span><h3>Find home row</h3><p>On a standard QWERTY keyboard, rest left fingers on A–S–D–F and right fingers on J–K–L–;. Feel the small tactile bumps on F and J. On Arabic 101 these physical positions produce ب and ت.</p></article><article><span class="guide-step">02</span><h3>Reach, then return</h3><p>Move only the assigned finger toward a target key and bring it back to its home position. Keep the hand soft; avoid stretching or striking hard.</p></article><article><span class="guide-step">03</span><h3>Use the other Shift</h3><p>For a shifted key, use Shift with the opposite hand when comfortable—for example, right Shift for a left-hand letter. Use a thumb lightly for Space.</p></article></div></div>
+          <div class="tip-row"><span class="tip-icon">i</span><p><strong>Browser limitation</strong> Key events show the physical key code and produced character; they cannot identify your actual finger, hand, posture, wrist angle, or physical effort. Use the guide as a cue, not as a claim that technique was detected.</p></div>
+        </section>
+
+        <section class="view" id="view-practice">
+          <div class="page-intro"><div class="eyebrow" data-i18n="practiceStudio">PRACTICE STUDIO</div><h1 data-i18n="practiceWithPurpose">Practice with purpose.</h1><p class="lead" data-i18n="practiceLead">Use a guided lesson or focus on a key group. Accuracy first; speed follows.</p></div>
+          <div class="practice-controls panel"><label><span data-i18n="practiceLanguage">Typing language</span><select id="practice-language"><option value="en">English · QWERTY</option><option value="ar">العربية · Arabic 101</option><option value="mix">Mixed · English + Arabic</option></select></label><label><span data-i18n="practiceMode">Practice mode</span><select id="practice-mode"><option value="guided">Guided practice</option><option value="free">Free practice</option><option value="custom">Custom text</option><option value="accuracy">Accuracy challenge · 95% goal</option><option value="timed">Timed practice · 60 sec</option><option value="weak">Focus keys</option></select></label><label id="custom-text-wrap" hidden><span>Custom text</span><input id="custom-text" type="text" maxlength="400" placeholder="Enter text to practise"></label><button class="primary-button" id="new-exercise" data-i18n="newExercise">New exercise <span>↻</span></button></div>
+          <div class="practice-layout"><div class="panel practice-panel"><div class="exercise-meta"><span id="exercise-label">Guided practice</span><span class="exercise-level" id="exercise-level">HOME ROW</span></div><div id="prompt-text" class="prompt-text" aria-label="Typing exercise text"></div><label class="sr-only" for="typing-input">Type the displayed exercise</label><textarea id="typing-input" rows="2" autocomplete="off" autocapitalize="off" spellcheck="false" aria-describedby="typing-help" placeholder="Click here and begin typing…"></textarea><div id="typing-help" class="typing-hint">Your exercise starts when you type. Use Backspace to correct a mistake.</div><div class="practice-stats"><div><span data-i18n="liveSpeed">SPEED</span><strong id="live-wpm">0 <small>WPM</small></strong></div><div><span data-i18n="accuracy">ACCURACY</span><strong id="live-accuracy">100<small>%</small></strong></div><div><span data-i18n="errors">ERRORS</span><strong id="live-errors">0</strong></div><div><span data-i18n="elapsed">TIME</span><strong id="live-time">0:00</strong></div></div><div class="practice-actions"><button class="text-button" id="reset-exercise" data-i18n="reset">Reset</button><span id="session-message" aria-live="polite"></span></div></div>
+            <aside class="panel coach-panel"><div class="coach-avatar">✧</div><div class="eyebrow" data-i18n="techniqueCoach">TECHNIQUE COACH</div><h3 id="coach-title">Find your home row</h3><p id="coach-text">Rest your left fingers on A–S–D–F and right fingers on J–K–L–;. Let your index fingers feel the small bumps on F and J.</p><div class="coach-divider"></div><div class="finger-guide"><kbd class="target-key-display" id="target-physical-key">—</kbd><i class="finger-dot" id="target-finger-dot"></i><div><strong id="target-guidance">Ready when you are</strong><small id="target-hand">Finger guidance appears as you type</small></div></div><div class="mastery-note"><span>◎</span><span>Lessons unlock at <strong>95% accuracy</strong> across two successful sessions.</span></div></aside></div>
+        </section>
+
+        <section class="view" id="view-shortcuts">
+          <div class="page-intro"><div class="eyebrow">KEYBOARD SHORTCUTS ACADEMY</div><h1>Small actions, smoother flow.</h1><p class="lead">Learn useful shortcuts in context. Combinations vary by operating system and app.</p></div>
+          <div class="shortcut-toolbar panel"><div class="segmented" role="group" aria-label="Shortcut platform"><button class="platform-choice active" data-platform="windows">Windows</button><button class="platform-choice" data-platform="mac">macOS</button></div><label class="shortcut-search"><span class="sr-only">Search shortcuts</span><input id="shortcut-search" type="search" placeholder="Search shortcuts…"></label></div>
+          <div id="shortcut-list" class="shortcut-grid"></div>
+        </section>
+
+        <section class="view" id="view-progress">
+          <div class="page-intro"><div class="eyebrow" data-i18n="progressAnalytics">PROGRESS & ANALYTICS</div><h1 data-i18n="yourGrowth">Your growth, in focus.</h1><p class="lead" data-i18n="progressLead">A reflection of practice completed on this device. No estimated or invented results.</p></div>
+          <div class="quick-stats progress-summary"></div>
+          <div class="insights-grid analytics-grid"><article class="panel activity-panel"><div class="panel-head"><div><h3 data-i18n="weeklyActivity">Weekly activity</h3><p data-i18n="practiceMinutes">Practice minutes · last 7 days</p></div></div><div class="week-chart" id="analytics-chart"></div></article><article class="panel focus-panel"><div class="panel-head"><div><h3 data-i18n="sectionProgress">Learning path progress</h3><p data-i18n="lessonsMastered">Lessons mastered in each language</p></div></div><div id="section-progress"></div></article></div>
+          <div class="panel history-panel"><div class="panel-head"><div><h3 data-i18n="recentSessions">Recent sessions</h3><p data-i18n="storedLocally">Stored locally in your browser</p></div></div><div class="table-wrap"><table><thead><tr><th data-i18n="date">Date</th><th data-i18n="language">Language</th><th>WPM</th><th data-i18n="accuracy">Accuracy</th><th data-i18n="duration">Duration</th></tr></thead><tbody id="session-history"></tbody></table></div></div>
+          <div class="panel achievements-panel"><div class="panel-head"><div><h3>Achievements</h3><p>Earned through completed practice and demonstrated accuracy</p></div><span class="panel-badge" id="xp-level">LEVEL 1 · 0 XP</span></div><div class="achievement-list" id="achievement-list"></div></div>
+        </section>
+
+        <section class="view" id="view-settings">
+          <div class="page-intro"><div class="eyebrow" data-i18n="preferences">PREFERENCES</div><h1 data-i18n="makeItYours">Make it yours.</h1><p class="lead" data-i18n="settingsLead">Your preferences and learning data stay in this browser.</p></div>
+          <div class="settings-grid"><article class="panel setting-card"><div><h3 data-i18n="appearance">Appearance</h3><p data-i18n="themeDescription">Choose a comfortable theme for practice.</p></div><select id="theme-setting" aria-label="Appearance"><option value="light">Light</option><option value="dark">Dark</option><option value="system">System</option></select></article>
+            <article class="panel setting-card"><div><h3 data-i18n="interfaceLanguage">Interface language</h3><p data-i18n="interfaceDescription">Separate from the language you practice.</p></div><select id="settings-language" aria-label="Interface language"><option value="en">English · LTR</option><option value="ar">العربية · RTL</option></select></article>
+            <article class="panel setting-card"><div><h3 data-i18n="dailyTarget">Daily practice target</h3><p data-i18n="dailyTargetDescription">A gentle reminder, not a requirement.</p></div><select id="daily-target"><option value="5">5 minutes</option><option value="10">10 minutes</option><option value="15">15 minutes</option><option value="20">20 minutes</option></select></article>
+            <article class="panel setting-card danger-setting"><div><h3 data-i18n="localData">Local learning data</h3><p data-i18n="localDataDescription">Export a backup or clear all progress saved on this device.</p></div><div class="button-stack"><button class="outline-button" id="export-data" data-i18n="exportBackup">Export backup</button><button class="danger-button" id="reset-data" data-i18n="resetProgress">Reset progress</button></div></article></div>
+          <div class="tip-row"><span class="tip-icon">i</span><p data-i18n="privacyNote"><strong>Privacy note</strong> Progress lives in localStorage on this browser. Clearing site data or switching browsers will remove it unless you export a backup.</p></div>
+        </section>
+
+        <section class="view" id="view-about">
+          <div class="page-intro"><div class="eyebrow">ABOUT KEYMASTER</div><h1>Practice grounded in learning research.</h1><p class="lead">The product uses evidence-informed design principles while staying careful about what the cited research does—and does not—prove about typing.</p></div>
+          <div class="insights-grid research-principles"><article class="panel"><div class="eyebrow">DELIBERATE PRACTICE</div><h3>Focused, useful feedback</h3><p>Lessons target a small set of physical positions and show mismatches immediately. Practice is intentional, but results depend on the learner and context.</p></article><article class="panel"><div class="eyebrow">DISTRIBUTED PRACTICE</div><h3>Revisit over time</h3><p>Review dates begin with same-session practice, then 1, 3, 7, and 14-day intervals. They are adjustable heuristics, not universal scientific prescriptions.</p></article><article class="panel"><div class="eyebrow">RETRIEVAL & LOAD</div><h3>Recall with gradual challenge</h3><p>Previously introduced keys reappear alongside new movements. Early lessons limit novelty; accuracy gates progression instead of a timer alone.</p></article></div>
+          <div class="section-heading"><div><div class="eyebrow">SELECTED REFERENCES</div><h2>Foundations and limits</h2></div></div>
+          <div class="research-list">
+            <article class="panel research-item"><h3>Ericsson, Krampe & Tesch-Römer (1993)</h3><p>The role of deliberate practice in the acquisition of expert performance. <em>Psychological Review, 100</em>(3), 363–406.</p><a href="https://doi.org/10.1037/0033-295X.100.3.363" target="_blank" rel="noopener noreferrer">Read publication ↗</a></article>
+            <article class="panel research-item"><h3>Cepeda et al. (2006)</h3><p>Distributed practice in verbal recall tasks: A review and quantitative synthesis. <em>Psychological Bulletin, 132</em>(3), 354–380.</p><a href="https://doi.org/10.1037/0033-2909.132.3.354" target="_blank" rel="noopener noreferrer">Read publication ↗</a></article>
+            <article class="panel research-item"><h3>Roediger & Karpicke (2006)</h3><p>Test-enhanced learning: Taking memory tests improves long-term retention. <em>Psychological Science, 17</em>(3), 249–255.</p><a href="https://doi.org/10.1111/j.1467-9280.2006.01693.x" target="_blank" rel="noopener noreferrer">Read publication ↗</a></article>
+            <article class="panel research-item"><h3>Sweller (1988)</h3><p>Cognitive load during problem solving: Effects on learning. <em>Cognitive Science, 12</em>(2), 257–285.</p><a href="https://doi.org/10.1207/s15516709cog1202_4" target="_blank" rel="noopener noreferrer">Read publication ↗</a></article>
+            <article class="panel research-item"><h3>Fitts & Posner (1967)</h3><p><em>Human Performance.</em> Brooks/Cole. A foundational account of cognitive, associative, and autonomous stages in skill learning.</p></article>
+            <article class="panel research-item"><h3>MacKenzie (1992)</h3><p>KSPC (keystrokes per character) as a characteristic of text entry techniques. <em>Human Factors, 34</em>(1), 63–78.</p><a href="https://doi.org/10.1177/001872089203400105" target="_blank" rel="noopener noreferrer">Read publication ↗</a></article>
+          </div>
+          <p class="research-caveat">These sources support general practice, memory, and text-entry ideas. They do not validate this specific bilingual curriculum, the 95% threshold, the finger assignments, or the review intervals as optimal.</p>
+        </section>
+      </div>
+      <footer class="footer"><span>© 2026 KeyMaster Academy</span><span><button class="footer-link" data-view="learn" data-i18n="learn">Learn</button><button class="footer-link" data-view="keyboard" data-i18n="keyboard">Keyboard</button><button class="footer-link" data-view="settings" data-i18n="settings">Settings</button></span><span data-i18n="builtForBetterTyping">Built for better typing, one key at a time.</span></footer>
+    </main>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="js/curriculum.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/keyboard.js"></script>
+  <script src="js/typing.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
