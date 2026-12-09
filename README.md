@@ -1,5 +1,7 @@
 # KeyMaster Academy
 
+[Open KeyMaster Academy](https://shuaibalhajj.github.io/KeyMaster-Academy/)
+
 A static, browser-only typing academy for learning English QWERTY and Arabic 101. KeyMaster focuses on deliberate movement and accuracy, then gradually builds fluency. It does not claim to measure a learner's physical finger use.
 
 ## Features
